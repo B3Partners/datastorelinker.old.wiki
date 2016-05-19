@@ -12,7 +12,7 @@ In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/mast
 * Oracle : [schema_export-oracle.sql]( datastorelinkerEntities/src/main/database/schema_export-oracle.sql )
 
 
-##  Deploy webapplicaties
+###  Deploy webapplicaties
 
 * datastorelinker
 
