@@ -8,8 +8,8 @@ of Oracle draaien.
 
 ### Draaien SQL scripts
 In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/master/src/main/database) folder staan de benodigde sql scripts voor zowel Postgres als Oracle:
-* Postgrs : [schema_export-postgres.sql]( datastorelinkerEntities/src/main/database/schema_export-postgres.sql )
-* Oracle : [schema_export-oracle.sql]( datastorelinkerEntities/src/main/database/schema_export-oracle.sql )
+* Postgres : [schema_export-postgres.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/src/main/database/schema_export-postgres.sql)
+* Oracle : [schema_export-oracle.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/src/main/database/schema-export-oracle.sql)
 
 
 ###  Deploy webapplicaties
@@ -17,9 +17,7 @@ In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/mast
 * datastorelinker
 
 ###  Verder met de instellingen
-Nadat de database is aangemaakt en de webapplicatie is gedeployed
-kunnen de instellingen worden goedgezet door de bijbehorende bestanden
-aan te passen en de webapplicaties te herladen via de Tomcat Manager.
+Nadat de database is aangemaakt en de webapplicatie is gedeployed kunnen de instellingen worden goedgezet door de bijbehorende bestanden aan te passen en de webapplicaties te herladen via de Tomcat Manager.
 
 ### Standaard beheerder account
 Na installatie is de standaard beheerder account als volgt:
