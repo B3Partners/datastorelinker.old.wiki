@@ -27,9 +27,7 @@ Na installatie is de standaard beheerder account als volgt:
 Hiermee kan worden ingelogd in de datastorelinker
 
 ### WEB-INF/users.xml 
-Hierin staat het beheerder account. In eerste instantie probeert de 
-datastorelinker in te loggen via de gebruikers die bekend zijn binnen 
-kaartenbalie. Mocht dit niet lukken kijkt hij binnen deze users.xml 
+Hierin staat het beheerder account. 
 
 ### WEB-INF/web.xml 
-Hierin staan instellingen voor de webapplicatie. Belangrijk is de url die verwijst naar kaartenbalie. 
+Hierin staan instellingen voor de webapplicatie. De url die verwijst naar kaartenbalie hoeft niet langer gebruitk te worden.
