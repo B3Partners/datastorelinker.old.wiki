@@ -7,9 +7,9 @@ of Oracle draaien.
 
 
 ### Draaien SQL scripts
-In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/master/src/main/database) folder staan de benodigde sql scripts voor zowel Postgres als Oracle:
-* Postgres : [schema_export-postgres.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/src/main/database/schema_export-postgres.sql)
-* Oracle : [schema_export-oracle.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/src/main/database/schema-export-oracle.sql)
+In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/master/database) folder staan de benodigde sql scripts voor zowel Postgres als Oracle:
+* Postgres : [schema_export-postgres.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/database/schema_export-postgres.sql)
+* Oracle : [schema_export-oracle.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/database/schema-export-oracle.sql)
 
 
 ###  Deploy webapplicaties
