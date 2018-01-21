@@ -50,3 +50,8 @@ Hierin staat het beheerder account.
 
 ### WEB-INF/web.xml 
 Hierin staan instellingen voor de webapplicatie. De url die verwijst naar kaartenbalie hoeft niet langer gebruikt te worden.
+
+### Opstarten
+
+Ga naar de web interface van datastore linker. Probeer in te loggen met de gebruikersnaam-wachtwoord combi voor het beheerders account (standaard `beheerder`, `beheerder`).
+Er kunnen nu fouten optreden. Dan gewoon nog een keer inloggen en desnoods nog een keer inloggen. 
