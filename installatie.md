@@ -14,7 +14,7 @@ In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/mast
 
 #### Oracle
 
-Voor gebruik van Postgis als datastore of als configuratiedatabase is het nodig dat de Oracle JDBC driver is geinstalleerd. Download daartoe de juiste versie en plaats deze ergens in het Java CLASSPATH. Voor het selecteren van de juiste versie is deze pagina behulpzaam: https://github.com/B3Partners/brmo/wiki/Welke-jdbc-driver
+Voor gebruik van Oracle als datastore of als configuratiedatabase is het nodig dat de Oracle JDBC driver is geinstalleerd. Download daartoe de juiste versie en plaats deze ergens in het Java CLASSPATH. Voor het selecteren van de juiste versie is deze pagina behulpzaam: https://github.com/B3Partners/brmo/wiki/Welke-jdbc-driver
 
 #### Postgis
 
