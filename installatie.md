@@ -12,8 +12,15 @@ In de [database](https://github.com/B3Partners/datastorelinkerEntities/tree/mast
 * Postgres : [schema_export-postgres.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/database/schema_export-postgres.sql)
 * Oracle : [schema_export-oracle.sql](https://github.com/B3Partners/datastorelinkerEntities/blob/master/database/schema-export-oracle.sql)
 
+#### Oracle
+
+Voor gebruik van Postgis als datastore of als configuratiedatabase is het nodig dat de Oracle JDBC driver is geinstalleerd. Download daartoe de juiste versie en plaats deze ergens in het Java CLASSPATH. Voor het selecteren van de juiste versie is deze pagina behulpzaam: https://github.com/B3Partners/brmo/wiki/Welke-jdbc-driver
+
 #### Postgis
-Voor postgis geldt dat dit script gedraaid moet worden tegen de database 'datastorelinker' die als owner de user 'datastorelinker' heeft:
+
+Voor gebruik van Postgis als datastore of als configuratiedatabase is het nodig dat de PostgreSQL JDBC driver is geinstalleerd. Download daartoe de juiste versie van https://jdbc.postgresql.org/download.html en plaats deze ergens in het Java CLASSPATH.
+
+Voor Postgis geldt dat het bovengenoemde configuratiescript gedraaid moet worden tegen de database 'datastorelinker' die als owner de user 'datastorelinker' heeft:
 
 Als user postgres:
 
@@ -27,9 +34,9 @@ Verder is het tijdens het opzetten handig om de volgende regels op te nemen in `
 
 In productie kan (moet) dat strenger ingeregeld worden.
 
-Verder is het nodig dat de PostgreSQL JDBC driver is geinstalleerd. Download daartoe de juiste versie van https://jdbc.postgresql.org/download.html en plaats deze ergens in het Java CLASSPATH.
-
 ###  Deploy webapplicaties
+
+Datastorelinker vereist Java JDK versie 8.
 
 * datastorelinker
 
@@ -46,7 +53,8 @@ Na installatie is de standaard beheerder account als volgt:
 Hiermee kan worden ingelogd in de datastorelinker
 
 ### WEB-INF/users.xml 
-Hierin staat het beheerder account. 
+Hierin staat het beheerder account. Het kan hier niet gewijzigd worden.
+Gebruikersbeheer gaat via het tabblad gebruikers in de web interface.
 
 ### WEB-INF/web.xml 
 Hierin staan instellingen voor de webapplicatie. De url die verwijst naar kaartenbalie hoeft niet langer gebruikt te worden.
