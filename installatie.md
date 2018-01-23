@@ -59,6 +59,15 @@ Gebruikersbeheer gaat via het tabblad gebruikers in de web interface.
 ### WEB-INF/web.xml 
 Hierin staan instellingen voor de webapplicatie. De url die verwijst naar kaartenbalie hoeft niet langer gebruikt te worden.
 
+In dit bestand kan een smtp server worden geconfigureerd zodat datastorelinker het resultaat van ETL-processen kan mailen:
+
+    <context-param>
+        <param-name>defaultSmtpHost</param-name>
+        <param-value>kmail.b3partners.nl</param-value>
+    </context-param> 
+
+Het is niet mogelijk een gebruikersnaam/ wachtwoord mee te geven. Het is daarom nodig een smtp server in te richten die de server waarop datastorelinker draait vertrouwd.
+
 ### Opstarten
 
 Ga naar de web interface van datastore linker. Probeer in te loggen met de gebruikersnaam-wachtwoord combi voor het beheerders account (standaard `beheerder`, `beheerder`).
