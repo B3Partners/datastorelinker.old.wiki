@@ -68,6 +68,8 @@ In dit bestand kan een smtp server worden geconfigureerd zodat datastorelinker h
 
 Het is niet mogelijk een gebruikersnaam/ wachtwoord mee te geven. Het is daarom nodig een smtp server in te richten die de server waarop datastorelinker draait vertrouwd.
 
+Indien hiervoor lokaal een SMTP-server wordt ingericht is het belangrijk te weten dat Datastorelinker lokaal niet vanaf localhost communiceert, maar met het IP-adres van de server. Die moet dus in de whitelist van de SMTP-server worden opgenomen. Denk er verder aan dat het `defaultSmtpHost` en `defaultFromEmailAddress` e-mail adres in `WEB-INF/web.xml` van datastorelinker de domeinnaam bevat waarvoor de SMTP-server is ingeregeld.
+
 ### Opstarten
 
 Ga naar de web interface van datastore linker. Probeer in te loggen met de gebruikersnaam-wachtwoord combi voor het beheerders account (standaard `beheerder`, `beheerder`).
